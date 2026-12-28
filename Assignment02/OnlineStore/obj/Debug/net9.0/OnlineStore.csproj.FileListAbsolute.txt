@@ -1,0 +1,14 @@
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\bin\Debug\net9.0\OnlineStore.exe
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\bin\Debug\net9.0\OnlineStore.deps.json
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\bin\Debug\net9.0\OnlineStore.runtimeconfig.json
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\bin\Debug\net9.0\OnlineStore.dll
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\bin\Debug\net9.0\OnlineStore.pdb
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.AssemblyInfoInputs.cache
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.AssemblyInfo.cs
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.dll
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\refint\OnlineStore.dll
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.pdb
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\OnlineStore.genruntimeconfig.cache
+C:\Users\ahmed\Desktop\ASP.NET\ASP.Net Cycle 50\03 Advanced C#\Session 02\Assignment\Assignment02\OnlineStore\obj\Debug\net9.0\ref\OnlineStore.dll
